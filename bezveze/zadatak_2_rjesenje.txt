@@ -1,0 +1,60 @@
+    1  sudo apt install git
+    2  git --version
+    3  cd ..
+    4  ls
+    5  git clone https://github.com/git/git.git
+    6  ls
+    7  cd git
+    8  man git
+    9  git log
+   10  man git
+   11  git rev log
+   12  man git
+   13  git-rev-list
+   14  git rev-list
+   15  man git
+   16  man git-log
+   17  git log --reverse
+   18  cd ~
+   19  ls
+   20  clear
+   21  mkdir bezveze
+   22  cd bezveze
+   23  npm init -y
+   24  micro package.json
+   25  npm install gretings
+   26  npm install greetings
+   27  touch wellcome.js
+   28  micr wellcome.js
+   29  micro wellcome.js
+   30  node wellcome.js
+   31  ls
+   32  touch sk_wellcome.sh
+   33  micro sk_wellcome.sh
+   34  chmod +x sk_wellcome.sh
+   35  ./sk_wellcome.sh
+   36  micro sk_wellcome.sh
+   37  ls
+   38  micro sk_wellcome.sh
+   39  pwd
+   40  micro sk_wellcome.sh
+   41  ./sk_wellcome.sh
+   42  ls
+   43  pwd
+   44  micro sk_wellcome.sh
+   45  ./sk_wellcome.sh
+   46  micro ~/.bashrc
+   47  source ~/.bashrc
+   48  ls
+   49  cd ..
+   50  ls
+   51  cd git
+   52  ls
+   53  cd ..
+   54  ls
+   55  cd node_project
+   56  ls
+   57  cd ..
+   58  cd bezveze
+   59  ls
+   60  history > zadatak_2_rjesenje.txt

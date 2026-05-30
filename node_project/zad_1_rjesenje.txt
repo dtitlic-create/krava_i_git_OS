@@ -1,0 +1,53 @@
+    1  clear
+    2  history
+    3  clear
+    4  sudo apt update
+    5  sudo apt install nodejs
+    6  node --version
+    7  sudo apt install npm
+    8  npm --version
+    9  which node
+   10  which npm
+   11  cd ~
+   12  pwd
+   13  ls
+   14  mkdir node_project
+   15  cd node_project
+   16  touch hello.js
+   17  micro --version
+   18  sudo apt install micro
+   19  ls
+   20  micro hello.js
+   21  node hello.js
+   22  micro hello.js
+   23  node hello.js
+   24  clear
+   25  sudo apt install cowsay
+   26  clear
+   27  cowsay "Cao, zdravo"
+   28  ls
+   29  touch krava.sh
+   30  micro krava.sh
+   31  chmod +x krava.sh
+   32  ./krava.sh Pozdrav
+   33  micro krava.sh
+   34  ./krava.sh Pozdrav
+   35  ls
+   36  ./krava.sh "$(node hello.js)"
+   37  man cowsay
+   38  cowsay -b "test"
+   39  man cowsay
+   40  cowsay -d "test"
+   41  cowsay -g "test"
+   42  cowsay -s "test"
+   43  man cowsay
+   44  cowsay -w "test"
+   45  cowsay -t "test"
+   46  cowsay -y "test"
+   47  ls
+   48  micro krava.sh
+   49  ./krava.sh -p "Zdravo"
+   50  micro krava.sh
+   51  ./krava.sh -p "Zdravo"
+   52  ./krava.sh "zdravo" -p
+   53  history > zad_1_rjesenje.txt
